@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D33'S COLLECTION</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <img src="logo.png" alt="D33'S COLLECTION logo" class="brand-logo" style="width:160px; height:auto;">
+        <div>
+          <h1 class="brand-title">D33'S COLLECTION</h1>
+          <p class="brand-sub">Luxury • Elegance • Confidence</p>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <a href="about.html">About</a>
+        <a class="cart-link" href="cart.html">Cart 🛒 <span id="cart-count">0</span></a>
+      </nav>
+    </div>
+    <div class="hero">
+      <h2>Welcome to D33'S COLLECTION</h2>
+      <p>Curated luxury pieces — become unforgettable.</p>
+    </div>
+    
+    </div>
+  </header>
+    <!-- BAG CATEGORY -->
+    <h2 class="category-title">👜 Bags Collection</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="bag1.jpg" alt="Bag 1">
+        <h3>Elegant Bag 1</h3>
+        <p class="price">₦2500</p>
+        <button class="add-to-cart" onclick="addToCart('Classic Leather Bag', 2500)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="bag2.jpg" alt="Bag 2">
+        <h3>Luxury Handbag</h3>
+        <p class="price">₦8,500</p>
+        <button class="add-to-cart" onclick="addToCart('Luxury Handbag', 12000)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="bag3.jpg" alt="Bag 3">
+        <h3>Mini Shoulder Bag</h3>
+        <p class="price">₦7,800</p>
+        <button class="add-to-cart" onclick="addToCart('Mini Shoulder Bag', 7800)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="bag4.jpg" alt="Bag 4">
+        <h3>Mini Shoulder Bag</h3>
+        <p class="price">₦7,000</p>
+        <button class="add-to-cart" onclick="addToCart('Mini Shoulder Bag', 7800)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="bag5.jpg" alt="Bag 5">
+        <h3>Mini Shoulder Bag</h3>
+        <p class="price">₦7,000</p>
+        <button class="add-to-cart" onclick="addToCart('Mini Shoulder Bag', 7800)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="bag6.jpg" alt="Bag 6">
+        <h3>Mini Shoulder Bag</h3>
+        <p class="price">₦7,800</p>
+        <button class="add-to-cart" onclick="addToCart('Mini Shoulder Bag', 7800)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="bag7.jpg" alt="Bag 7">
+        <h3>Mini Shoulder Bag</h3>
+        <p class="price">₦8,500</p>
+        <button class="add-to-cart" onclick="addToCart('Mini Shoulder Bag', 7800)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="bag8.jpg" alt="Bag 8">
+        <h3>Mini Shoulder Bag</h3>
+        <p class="price">₦10,500</p>
+        <button class="add-to-cart" onclick="addToCart('Mini Shoulder Bag', 7800)">Add to Cart</button>
+      </div>
+
+      <!-- Add up to bag10 -->
+    </div>
+
+    <!-- SHOES CATEGORY -->
+    <h2 class="category-title">👟 Shoes Collection</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="shoe1.jpg" alt="Shoe 1">
+        <h3>Casual Sneakers</h3>
+        <p class="price">₦14,000</p>
+        <button class="add-to-cart" onclick="addToCart('Casual Sneakers', 14000)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="shoe3.jpg" alt="Shoe 3">
+        <h3>Running Trainers</h3>
+        <p class="price">₦13,000</p>
+        <button class="add-to-cart" onclick="addToCart('Running Trainers', 13000)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="shoe4.jpg" alt="Shoe 4">
+        <h3>Running Trainers</h3>
+        <p class="price">₦13,000</p>
+        <button class="add-to-cart" onclick="addToCart('Running Trainers', 13000)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="shoe5.jpg" alt="Shoe 5">
+        <h3>Running Trainers</h3>
+        <p class="price">₦13,000</p>
+        <button class="add-to-cart" onclick="addToCart('Running Trainers', 13000)">Add to Cart</button>
+      </div>
+
+      <!-- Add up to shoe10 -->
+    </div>
+
+    <!-- ACCESSORIES CATEGORY -->
+    <h2 class="category-title">💍 Accessories</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="acc1.jpg" alt="Accessory 1">
+        <h3>Gold Wristwatch</h3>
+        <p class="price">₦18,000</p>
+        <button class="add-to-cart" onclick="addToCart('Gold Wristwatch', 18000)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="acc2.jpg" alt="Accessory 2">
+        <h3>Pearl Necklace</h3>
+        <p class="price">₦10,500</p>
+        <button class="add-to-cart" onclick="addToCart('Pearl Necklace', 10500)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="acc3.jpg" alt="Accessory 3">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="acc4.jpg" alt="Accessory 4">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="acc5.jpg" alt="Accessory 5">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="acc6.jpg" alt="Accessory 6">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="acc7.jpg" alt="Accessory 7">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+      
+      <div class="product">
+        <img src="acc8.jpg" alt="Accessory 8">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="acc9.jpg" alt="Accessory 9">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="acc10.jpg" alt="Accessory 10">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="acc11.jpg" alt="Accessory 11">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="acc12.jpg" alt="Accessory 12">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="acc13.jpg" alt="Accessory 13">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="acc14.jpg" alt="Accessory 14">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="acc15.jpg" alt="Accessory 15">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="acc16.jpg" alt="Accessory 16">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <!-- Add up to acc10 -->
+  </div>
+
+    <!-- Lip Gloss CATEGORY -->
+    <h2 class="category-title">Lip Gloss</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="lg1.jpg" alt="Lip Gloss 1" >
+        <h3>Gold Wristwatch</h3>
+        <p class="price">₦18,000</p>
+        <button class="add-to-cart" onclick="addToCart('Gold Wristwatch', 18000)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="lg2.jpg" alt="Lip Gloss 2">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="lg3.jpg" alt="Lip Gloss 3">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="lg4.jpg" alt="Lip Gloss 4">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="lg5.jpg" alt="Lip Gloss 5">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="lg6.jpg" alt="Lip Gloss 6">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="lg7.jpg" alt="Lip Gloss 7">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="lg8.jpg" alt="Lip Gloss 8">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦8,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      </div>
+
+    <!-- Cap CATEGORY -->
+    <h2 class="category-title">Cap</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="cap1.jpg" alt="Cap 1" >
+        <h3>Gold Wristwatch</h3>
+        <p class="price">₦2,000</p>
+        <button class="add-to-cart" onclick="addToCart('Gold Wristwatch', 18000)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="cap2.jpg" alt="cap 2">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦2,000</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="cap3.jpg" alt="Cap 3">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦2,200</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+  </div>
+      <!-- perfume CATEGORY -->
+    <h2 class="category-title">Perfume</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="pef1.jpg" alt="pef 1" >
+        <h3>Pocket perfume</h3>
+        <p class="price">₦1,500</p>
+        <button class="add-to-cart" onclick="addToCart('Gold Wristwatch', 18000)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="pef2.jpg" alt="pef 2">
+        <h3>Body Spray</h3>
+        <p class="price">₦1,600</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="pef3.jpg" alt="pef 3">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦2,000</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="pef4.jpg" alt="pef 4">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦2,000</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="pef5.jpg" alt="pef 5">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦2,000</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="pef6.jpg" alt="pef 6">
+        <h3>Designer Sunglasses</h3>
+        <p class="price">₦2,000</p>
+        <button class="add-to-cart" onclick="addToCart('Designer Sunglasses', 8200)">Add to Cart</button>
+      </div>
+
+    </div>
+  </main>
+<footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <img src="logo.png" alt="logo" class="footer-logo" style="width:120px; height:auto;">
+        <p>&copy; 2025 D33'S COLLECTION</p>
+      </div>
+      <div class="footer-contact">
+        <p><strong>CEO:</strong>  Michael </p>
+        <p><strong>Assistiant:</strong> Deborah </p>
+        <p>Email: d33collection@gmail.com</p>
+        <p>Phone: +234 907 760 8409</p>
+      </div>
+    </div>
+  </footer>
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
